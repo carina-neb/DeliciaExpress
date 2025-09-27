@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizar Pedido - Delícia Express</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">Delícia Express</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="cadastro.html">Criar Conta</a></li>
+                    <li><a href="login.html">Entrar</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container personalizacao">
+        <h2 class="section-title">Personalizar Seu Hambúrguer</h2>
+        
+        <div class="pedido-detalhes">
+            <h3>Hambúrguer Artesanal</h3>
+            <p>Pão brioche, carne 180g, queijo cheddar, alface, tomate e molho especial</p>
+            <p class="preco">Preço base: R$ 24,90</p>
+        </div>
+        
+        <div class="opcoes-personalizacao">
+            <form id="form-pedido" action="fazer_pedido.php" method="POST">
+                <div class="opcao-group">
+                    <h3>Adicionais (Valor Extra)</h3>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="bacon" name="adicionais[]" value="bacon">
+                            <label for="bacon">Bacon</label>
+                        </div>
+                        <span>+ R$ 3,00</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="ovo" name="adicionais[]" value="ovo">
+                            <label for="ovo">Ovo</label>
+                        </div>
+                        <span>+ R$ 2,00</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="cheddar-extra" name="adicionais[]" value="cheddar-extra">
+                            <label for="cheddar-extra">Cheddar Extra</label>
+                        </div>
+                        <span>+ R$ 4,00</span>
+                    </div>
+                </div>
+                
+                <div class="opcao-group">
+                    <h3>Saladas</h3>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="alface" name="saladas[]" value="alface">
+                            <label for="alface">Alface</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="tomate" name="saladas[]" value="tomate">
+                            <label for="tomate">Tomate</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="cebola" name="saladas[]" value="cebola">
+                            <label for="cebola">Cebola</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="picles" name="saladas[]" value="picles">
+                            <label for="picles">Picles</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                </div>
+                
+                <div class="opcao-group">
+                    <h3>Molhos</h3>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="barbecue" name="molhos[]" value="barbecue">
+                            <label for="barbecue">Barbecue</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="mostarda-mel" name="molhos[]" value="mostarda-mel">
+                            <label for="mostarda-mel">Mostarda e Mel</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                    <div class="opcao-item">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="chipotle" name="molhos[]" value="chipotle">
+                            <label for="chipotle">Chipotle</label>
+                        </div>
+                        <span>Grátis</span>
+                    </div>
+                </div>
+                
+                <div class="opcao-group">
+                    <h3>Ponto da Carne</h3>
+                    <div>
+                        <input type="radio" id="mal-passada" name="ponto" value="mal-passada" checked>
+                        <label for="mal-passada">Mal Passada</label>
+                        
+                        <input type="radio" id="ao-ponto" name="ponto" value="ao-ponto">
+                        <label for="ao-ponto">Ao Ponto</label>
+                        
+                        <input type="radio" id="bem-passada" name="ponto" value="bem-passada">
+                        <label for="bem-passada">Bem Passada</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes" name="observacoes" rows="4" placeholder="Alguma observação especial?"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%;">Finalizar Pedido</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delícia Express</h3>
+                    <p>Entregamos os melhores lanches com qualidade e agilidade.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Telefone: (11) 9999-9999</p>
+                    <p>Email: contato@deliciaexpress.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sábado: 11h às 23h</p>
+                    <p>Domingos e Feriados: 11h às 22h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delícia Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

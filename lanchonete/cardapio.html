@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Delícia Express</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">Delícia Express</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="cadastro.html">Criar Conta</a></li>
+                    <li><a href="login.html">Entrar</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title" style="margin-top: 100px;">Nosso Cardápio</h2>
+        <div class="cardapio-grid">
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Hambúrguer+Artesanal" alt="Hambúrguer Artesanal">
+                <div class="cardapio-info">
+                    <h3>Hambúrguer Artesanal</h3>
+                    <p>Pão brioche, carne 180g, queijo cheddar, alface, tomate e molho especial</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 24,90</span>
+                        <button class="btn-adicionar" onclick="location.href='pedido.html'">Personalizar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/4ECDC4/FFFFFF?text=Burger+Duplo" alt="Burger Duplo">
+                <div class="cardapio-info">
+                    <h3>Burger Duplo</h3>
+                    <p>Dois hambúrgueres, queijo cheddar, bacon, alface, tomate e molho especial</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 32,90</span>
+                        <button class="btn-adicionar" onclick="location.href='pedido.html'">Personalizar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/45B7D1/FFFFFF?text=X-Bacon" alt="X-Bacon">
+                <div class="cardapio-info">
+                    <h3>X-Bacon</h3>
+                    <p>Hambúrguer, queijo, bacon, alface, tomate e maionese</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 28,90</span>
+                        <button class="btn-adicionar" onclick="location.href='pedido.html'">Personalizar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/96CEB4/000000?text=Batata+Frita" alt="Batata Frita">
+                <div class="cardapio-info">
+                    <h3>Batata Frita</h3>
+                    <p>Porção de batata frita crocante</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 12,90</span>
+                        <button class="btn-adicionar">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/FFE66D/000000?text=Batata+Premium" alt="Batata Premium">
+                <div class="cardapio-info">
+                    <h3>Batata Premium</h3>
+                    <p>Batata rústica temperada com ervas finas e queijo parmesão</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 15,90</span>
+                        <button class="btn-adicionar">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cardapio-item">
+                <img src="https://via.placeholder.com/300x200/6A0572/FFFFFF?text=MilkShake+Chocolate" alt="MilkShake Chocolate">
+                <div class="cardapio-info">
+                    <h3>MilkShake Chocolate</h3>
+                    <p>MilkShake cremoso de chocolate</p>
+                    <div class="cardapio-preco">
+                        <span class="preco">R$ 18,90</span>
+                        <button class="btn-adicionar">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delícia Express</h3>
+                    <p>Entregamos os melhores lanches com qualidade e agilidade.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Telefone: (11) 9999-9999</p>
+                    <p>Email: contato@deliciaexpress.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sábado: 11h às 23h</p>
+                    <p>Domingos e Feriados: 11h às 22h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delícia Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

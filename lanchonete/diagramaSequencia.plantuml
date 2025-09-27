@@ -1,0 +1,40 @@
+@startuml
+actor Usuario
+boundary Web as "Sistema Web (Front-End)"
+control Servidor as "Servidor PHP"
+database DB as "Banco de Dados"
+
+== Login ==
+Usuario -> Web: Acessa página de Login
+Web -> Usuario: Exibe formulário
+Usuario -> Web: Envia usuário e senha
+Web -> Servidor: Requisição de autenticação
+Servidor -> DB: Verifica credenciais
+DB --> Servidor: Resultado (válido/inválido)
+Servidor --> Web: Retorna status de login
+Web --> Usuario: Confirma login ou erro
+
+== Escolher Lanche ==
+Usuario -> Web: Acessa cardápio
+Web -> Usuario: Exibe opções de lanches
+Usuario -> Web: Seleciona "Hambúrguer"
+Web -> Servidor: Solicita personalizações
+Servidor -> DB: Busca opções (molho, queijo, etc.)
+DB --> Servidor: Lista de personalizações
+Servidor --> Web: Retorna opções
+Web --> Usuario: Exibe customização
+Usuario -> Web: Personaliza pedido
+Web -> Servidor: Envia pedido
+Servidor -> DB: Salva pedido
+DB --> Servidor: Confirmação
+Servidor --> Web: Pedido registrado
+Web --> Usuario: Mostra número do pedido
+
+== Rastrear Pedido ==
+Usuario -> Web: Solicita rastrear pedido
+Web -> Servidor: Requisição status pedido
+Servidor -> DB: Consulta status
+DB --> Servidor: Retorna status (Ex: Em preparo)
+Servidor --> Web: Status atualizado
+Web --> Usuario: Exibe status atual do pedido
+@enduml

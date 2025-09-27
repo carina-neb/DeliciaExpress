@@ -1,0 +1,35 @@
+@startuml
+actor Cliente
+actor Admin
+
+rectangle "Sistema Lanchonete Online" {
+  
+  (Cadastrar-se) as Cadastrar
+  (Fazer Login) as Login
+  (Visualizar Cardápio) as Cardapio
+  (Personalizar Pedido) as Personalizar
+  (Finalizar Pedido) as Pedido
+  (Rastrear Pedido) as Rastrear
+  (Efetuar Pagamento) as Pagamento
+  
+  (Gerenciar Cardápio) as GCardapio
+  (Gerenciar Pedidos) as GPedidos
+  (Gerenciar Usuários) as GUsuarios
+  
+  Cliente --> Cadastrar
+  Cliente --> Login
+  Cliente --> Cardapio
+  Cliente --> Personalizar
+  Cliente --> Pedido
+  Cliente --> Rastrear
+  Cliente --> Pagamento
+
+  Admin --> GCardapio
+  Admin --> GPedidos
+  Admin --> GUsuarios
+  
+  Pedido --> Rastrear : <<include>>
+  Pedido --> Pagamento : <<include>>
+  Personalizar --> Pedido : <<extend>>
+}
+@enduml

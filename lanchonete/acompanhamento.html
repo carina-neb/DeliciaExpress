@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acompanhar Pedido - Delícia Express</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">Delícia Express</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="cadastro.html">Criar Conta</a></li>
+                    <li><a href="login.html">Entrar</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container status-pedido">
+        <h2 class="section-title">Acompanhe Seu Pedido</h2>
+        
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3 class="ativo">Pedido Recebido</h3>
+                    <p>Seu pedido foi recebido e está sendo processado</p>
+                    <small>10:30</small>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>Em Preparação</h3>
+                    <p>Seu lanche está sendo preparado com carinho</p>
+                    <small>10:35</small>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>Saiu para Entrega</h3>
+                    <p>Seu pedido está a caminho</p>
+                    <small>10:50</small>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>Entregue</h3>
+                    <p>Pedido entregue com sucesso!</p>
+                    <small>11:10</small>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem;">
+            <p><strong>Tempo estimado:</strong> 30-40 minutos</p>
+            <p><strong>Número do pedido:</strong> #2023001</p>
+            <button class="btn-primary" onclick="location.href='index.html'">Fazer Novo Pedido</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delícia Express</h3>
+                    <p>Entregamos os melhores lanches com qualidade e agilidade.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Telefone: (11) 9999-9999</p>
+                    <p>Email: contato@deliciaexpress.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sábado: 11h às 23h</p>
+                    <p>Domingos e Feriados: 11h às 22h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delícia Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

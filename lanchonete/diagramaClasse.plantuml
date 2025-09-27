@@ -1,0 +1,67 @@
+@startuml
+class Usuario {
+  -id: int
+  -nome: string
+  -email: string
+  -senha: string
+  +cadastrar()
+  +login()
+  +atualizarPerfil()
+}
+
+class Cliente {
+  +fazerPedido()
+  +rastrearPedido()
+}
+
+class Admin {
+  +gerenciarCardapio()
+  +gerenciarPedidos()
+  +gerenciarUsuarios()
+}
+
+class Pedido {
+  -id: int
+  -data: datetime
+  -status: string
+  -valorTotal: float
+  +calcularTotal()
+  +atualizarStatus()
+}
+
+class ItemPedido {
+  -quantidade: int
+  -observacao: string
+  +adicionarItem()
+  +removerItem()
+}
+
+class Produto {
+  -id: int
+  -nome: string
+  -descricao: string
+  -preco: float
+  +editarProduto()
+}
+
+class Personalizacao {
+  -id: int
+  -descricao: string
+  -precoAdicional: float
+}
+
+class Pagamento {
+  -id: int
+  -metodo: string
+  -valor: float
+  +processarPagamento()
+}
+
+Usuario <|-- Cliente
+Usuario <|-- Admin
+Cliente "1" -- "N" Pedido
+Pedido "1" -- "N" ItemPedido
+ItemPedido "1" -- "1" Produto
+Produto "1" -- "N" Personalizacao
+Pedido "1" -- "1" Pagamento
+@enduml
